@@ -5,6 +5,8 @@ You suggest it on X. I (try to) build it. Y'all are my test dummies.
 I'm relearning code with AI in public, and this is the master list of ideas people have thrown at me.
 Some will be useful. Some will be weird. Some will break spectacularly.
 
+I keep this list updated with Grok Bot.
+
 **Want to add one?** Reply to me on [X](https://x.com/tommithetechie) or [open an issue](../../issues/new?template=build-request.md).
 
 ---
